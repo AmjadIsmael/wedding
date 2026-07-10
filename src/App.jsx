@@ -28,7 +28,7 @@ const schedule = [
   { time: '9:30 PM', title: 'Celebration & Dancing' },
 ]
 
-const rsvpWhatsAppNumber = '96171230797'
+const rsvpWhatsAppNumber = '96171053328' 
 
 const galleryImages = [
   {
